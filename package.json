@@ -4,8 +4,13 @@
   "description": "Sistema de agendamento para profissionais autonomos (barbeiros, manicures)",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js"
-  },
+  "start": "node src/server.js",
+  "test": "jest --runInBand"
+},
+"jest": {
+  "testEnvironment": "node",
+  "testTimeout": 20000
+},
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "dotenv": "^18.0.10",
