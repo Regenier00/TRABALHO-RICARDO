@@ -27,7 +27,10 @@ app.use((req, res) => {
 
 app.use(tratarErros);
 
-const porta = process.env.PORT || 3000;
-app.listen(porta, () => {
-  console.log(`Servidor rodando em http://localhost:${porta}`);
-});
+if (require.main === module) {
+  const porta = process.env.PORT || 3000;
+  app.listen(porta, () => {
+    console.log(`Servidor rodando em http://localhost:${porta}`);
+  });
+}
+module.exports = app;
