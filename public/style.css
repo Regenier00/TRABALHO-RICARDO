@@ -36,10 +36,16 @@ input, select {
   border-radius: 4px;
 }
 
-.pagina-login input {
+.pagina-login input,
+.pagina-painel form input,
+.pagina-painel form select {
   display: block;
   width: 280px;
   max-width: 100%;
+}
+
+.resumo {
+  text-align: center;
 }
 
 button {
