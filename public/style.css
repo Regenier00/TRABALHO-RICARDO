@@ -32,6 +32,8 @@ input, select {
   padding: 6px;
   margin-top: 4px;
   box-sizing: border-box;
+  border: 1px solid #e67e22;
+  border-radius: 4px;
 }
 
 .pagina-login input {
