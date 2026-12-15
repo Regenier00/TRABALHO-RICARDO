@@ -87,7 +87,7 @@ router.delete('/:id', async (req, res) => {
   res.status(204).send();
 });
 
-// Chama a procedure concluir_agendamento
+
 router.put('/:id/concluir', async (req, res) => {
   const existe = await pool.query(SELECT_AGENDAMENTO + ' AND a.id = $2', [req.usuarioId, req.params.id]);
   if (existe.rows.length === 0) {
